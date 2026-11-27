@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CS2 Training — Главная</title>
+    <title>CS2 HUB — Главная</title>
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -19,7 +19,7 @@
 </header>
 
 <div class="container">
-    <!-- Hero секция как на 3 фото -->
+    <!-- Hero секция -->
     <section class="hero-grid">
         <div>
             <div class="badge">
@@ -27,13 +27,6 @@
                 Тренировки в удобное время
             </div>
             <h1 class="hero-title">Прокачай свой скилл в <span>CS2</span> на любой карте</h1>
-            <div class="hero-action-box">
-                <div class="hero-action-text">
-                    База знаний
-                    <strong>100% БЕСПЛАТНО</strong>
-                </div>
-                <a href="#upload-section" class="btn-cyan">Добавить видео</a>
-            </div>
         </div>
 
         <div class="hero-art-card">
@@ -42,7 +35,7 @@
         </div>
     </section>
 
-    <!-- Блок статистики как на 2 фото -->
+    <!-- Блок статистики -->
     <h2 class="section-center-title">О тренировках</h2>
     <section class="stats-grid">
         <div class="stat-card">
@@ -63,7 +56,7 @@
         </div>
     </section>
 
-    <!-- Список навыков как на 4 фото -->
+    <!-- Список навыков -->
     <section class="features-box">
         <ul class="features-list">
             <li>Анализ твоей игры и игр ПРО-игроков</li>
@@ -78,54 +71,11 @@
             <li>Коммуникация и шотколлинг</li>
         </ul>
     </section>
-
-    <!-- Форма добавления видео -->
-    <section class="upload-box" id="upload-section">
-        <h2>+ Загрузить видео (YouTube или MP4)</h2>
-        <form id="add-video-form">
-            <div class="form-grid">
-                <div class="form-group">
-                    <label for="video-title">Название тренировки</label>
-                    <input type="text" id="video-title" placeholder="Например: Идеальный спрей АК-47" required>
-                </div>
-                <div class="form-group">
-                    <label for="video-url">Ссылка на YouTube или путь к .mp4</label>
-                    <input type="text" id="video-url" placeholder="https://www.youtube.com/watch?v=..." required>
-                </div>
-                <div class="form-group">
-                    <label for="video-category">Раздел</label>
-                    <select id="video-category">
-                        <option value="главная">Главная</option>
-                        <option value="inf1">Стрельба (inf1)</option>
-                        <option value="inf2">Гранаты (inf2)</option>
-                        <option value="inf3">Тактика (inf3)</option>
-                    </select>
-                </div>
-            </div>
-            <button type="submit" class="btn-cyan">Добавить на сайт</button>
-            <p class="note">* Видео сохраняются в твоём браузере. Для публикации для всех — добавляй ссылку в HTML-код нужной папки.</p>
-        </form>
-    </section>
-
-    <h2 class="section-title">Видеоуроки: Общие тренировки</h2>
-    <div id="dynamic-videos" data-category="главная" class="video-grid" style="margin-bottom: 24px;"></div>
-
-    <div class="video-grid">
-        <div class="video-card">
-            <div class="video-wrapper">
-                <iframe src="https://www.youtube.com/embed/u43h-pC1F9M" allowfullscreen></iframe>
-            </div>
-            <div class="video-info">
-                <h3>Базовая разминка перед матчем в CS2</h3>
-            </div>
-        </div>
-    </div>
 </div>
 
 <footer>
     CS2 HUB &copy; 2025
 </footer>
 
-<script src="../script.js"></script>
 </body>
 </html>
